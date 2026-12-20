@@ -1,0 +1,41 @@
+{
+  "data": {
+    "type": "analysis",
+    "id": "NjY0MjRlOTFjMDIyYTkyNWM0NjU2NWQzYWNlMzFmZmI6MTcwMjk5ODQwMA==",
+    "attributes": {
+      "status": "completed",
+      "date": 1766217600,
+      "stats": {
+        "malicious": 2,
+        "suspicious": 1,
+        "undetected": 60,
+        "harmless": 0,
+        "timeout": 0
+      },
+      "results": {
+        "Kaspersky": {
+          "category": "malicious",
+          "result": "HEUR:Trojan.Win32.Generic"
+        },
+        "DrWeb": {
+          "category": "malicious",
+          "result": "Trojan.Siggen.12345"
+        },
+        "ESET-NOD32": {
+          "category": "suspicious",
+          "result": "a variant of Win32/Agent"
+        },
+        "Microsoft": {
+          "category": "undetected",
+          "result": null
+        }
+      }
+    }
+  },
+  "meta": {
+    "file_info": {
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+      "size": 68
+    }
+  }
+}
